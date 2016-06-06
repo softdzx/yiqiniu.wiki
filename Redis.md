@@ -1,1 +1,1 @@
-Welcome to the yiqiniu wiki!
+ 黄健宏 http://huangz.me/
